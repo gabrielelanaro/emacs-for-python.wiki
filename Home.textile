@@ -1,7 +1,7 @@
 <h1>Emacs for python development</h1>
 This package is a collection of emacs extensions to boost the productivity using the python programming language, to use it, download it and
 
-@(load-file "/path/to/emacs-for-python/python-collection.el")@
+@(load-file "/path/to/emacs-for-python/epy-init.el")@
 
 in your .emacs file.
 Hopefully I will provide a better packaging way (fixing names, cleaning, archiving...)
