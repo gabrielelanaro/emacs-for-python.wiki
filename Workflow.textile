@@ -303,68 +303,38 @@ ul.auto-toc {
 
 <div class="section" id="intro">
 <h1>Intro</h1>
-<p>Emacs-for-python pacakage is configured to be upstarted quickly, you
-shouln't spend your time in configuring and tweaking your emacs
-environment (and searching for appropriate extensions).</p>
-<p>Most of the selected extensions are &quot;intelligent&quot;, they aren't
-intrusive and they don't touch your focus.</p>
-<p>After installing the package (it's a matter of load-file), fire up
-emacs.</p>
+<p>Emacs-for-python pacakage is configured to be upstarted quickly, you shouln't spend your time in configuring and tweaking your emacs environment (and searching for appropriate extensions).</p>
+<p>Most of the selected extensions are &quot;intelligent&quot;, they aren't intrusive and they don't touch your focus.</p>
+<p>After installing the package (it's a matter of load-file), fire up emacs.</p>
 </div>
 <div class="section" id="starting">
 <h1>Starting</h1>
-<p>To open a new file you can proceed as usual, with the <cite>C-x C-f</cite>
-keystrokes, you would see the ido-mode prompt with fuzzy completion
-enabled, it's fairly intuitive, type some keywords and you will be
-searching throught files. It remembers your choices and prompt you for
-the most used files.</p>
+<p>To open a new file you can proceed as usual, with the <cite>C-x C-f</cite> keystrokes, you would see the ido-mode prompt with fuzzy completion enabled, it's fairly intuitive, type some keywords and you will be searching throught files. It remembers your choices and prompt you for the most used files.</p>
 </div>
 <div class="section" id="editing">
 <h1>Editing</h1>
-<p>After opening your python module you will have automatically activated
-some useful things:</p>
-<ul>
-<li><dl class="first docutils">
-<dt>flymake error checking, errors are displayed automatically with a</dt>
-<dd><p class="first last">red line, hover your mouse over the line to see an error message.</p>
-</dd>
-</dl>
-</li>
-<li><p class="first">auto-completion it complete words in the current buffers,
-unfortunately I haven't found a good way to include &quot;intellisense&quot;.</p>
-</li>
+<p>After opening your python module you will have automatically activated some useful things:</p>
+<ul class="simple">
+<li>flymake error checking, errors are displayed automatically with a red line, hover your mouse over the line to see an error message.</li>
+<li>auto-completion it complete words in the current buffers, unfortunately I haven't found a good way to include &quot;intellisense&quot;.</li>
 </ul>
 <p>There are also editing facilities:</p>
 <ul class="simple">
-<li><em>snippets</em> with yasnippet (with modified, more python-compliant
-snippets). Type the start of a word, like &quot;class&quot;, press TAB and it
-expands itself in a snippet. It's integrated with auto-completion,
-they don't collide.</li>
-<li><em>autoclosing brackets</em>, type a bracket, it will be closed
-automatically. Select a region of text, type an opening bracket, the
-text is wrapped between brackets automatically. You can't live
-without that.</li>
-<li><em>open-next-line</em>: type <cite>C-o</cite> inside a sentence, you will be teleported
-to the next line, with the correct indentation.</li>
+<li><em>snippets</em> with yasnippet (with modified, more python-compliant snippets). Type the start of a word, like &quot;class&quot;, press TAB and it expands itself in a snippet. It's integrated with auto-completion, they don't collide.</li>
+<li><em>autoclosing brackets</em>, type a bracket, it will be closed automatically. Select a region of text, type an opening bracket, the text is wrapped between brackets automatically. You can't live without that.</li>
+<li><em>open-next-line</em>: type <cite>C-o</cite> inside a sentence, you will be teleported to the next line, with the correct indentation.</li>
 </ul>
-<p>After editing the files you may want to execute the code.  I would not
-recommend the execution facilities of &quot;python-mode&quot;, instead I suggest
-you to act in this way:</p>
+<p>After editing the files you may want to execute the code.  I would not recommend the execution facilities of &quot;python-mode&quot;, instead I suggest you to act in this way:</p>
 <pre class="literal-block">
 M-x compile
 &lt;interactive&gt; python whathever_test_to_do
 </pre>
-<p>In this way the tracebacks are automatically highlighted and you can
-re-run easily the command (Be careful to the working directory!)</p>
-<p>Very Good! Test are all green, you may want to register your changes
-to version control:</p>
+<p>In this way the tracebacks are automatically highlighted and you can re-run easily the command (Be careful to the working directory!)</p>
+<p>Very Good! Test are all green, you may want to register your changes to version control:</p>
 <pre class="literal-block">
 C-x v v
 </pre>
-<p>This will select the right thing to do, if the file is unregistered,
-it will be registered, else it will commit and prompt you for logging
-message. If you have other needs, I suggest you to spawn a shell and
-use it.</p>
+<p>This will select the right thing to do, if the file is unregistered, it will be registered, else it will commit and prompt you for logging message. If you have other needs, I suggest you to spawn a shell and use it.</p>
 </div>
 <div class="section" id="others">
 <h1>Others</h1>
@@ -372,19 +342,15 @@ use it.</p>
 <pre class="literal-block">
 M-c q
 </pre>
-<p>Will prompt you for an expression, the result is in the kill ring, you
-can yank it in the text with <cite>C-y</cite></p>
-<p>Cut/Copy/Paste from external applications is easy, the keys are
-remapped with the <cite>super</cite> key:</p>
+<p>Will prompt you for an expression, the result is in the kill ring, you can yank it in the text with <cite>C-y</cite></p>
+<p>Cut/Copy/Paste from external applications is easy, the keys are remapped with the <cite>super</cite> key:</p>
 <pre class="literal-block">
 Cut:   s-x
 Copy:  s-c
 Paste: s-v
 </pre>
-<p>The buffer are improved with the same ido interface plus Ibuffer, it's
-much colorful and has nice sorting functionalities.</p>
-<p>Can't go with <cite>M-Tab</cite> keys (the desktop keep switching application)?
-No problem it's remapped with <cite>C-Tab</cite>.</p>
+<p>The buffer are improved with the same ido interface plus Ibuffer, it's much colorful and has nice sorting functionalities.</p>
+<p>Can't go with <cite>M-Tab</cite> keys (the desktop keep switching application)?  No problem it's remapped with <cite>C-Tab</cite>.</p>
 </div>
 </div>
 </body>
