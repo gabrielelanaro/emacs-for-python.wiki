@@ -3,4 +3,7 @@ This package is a collection of emacs extensions to boost the productivity using
 
 @(load-file "/path/to/emacs-for-python/python-collection.el")@
 
-There will be provided also instructions of the typical workflow.
+in your .emacs file.
+Hopefully I will provide a better packaging way (fixing names, cleaning, archiving...)
+
+I've at least drafted a page with the typical [[Workflow]], that presents in an useful manner which are the most useful features.
