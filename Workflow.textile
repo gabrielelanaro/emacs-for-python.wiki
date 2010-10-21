@@ -48,6 +48,11 @@ Very Good! Test are all green, you may want to register your changes to version 
 
 This will select the right thing to do, if the file is unregistered, it will be registered, else it will commit and prompt you for logging message. If you have other needs, I suggest you to spawn a shell and use it.
 
+h3. Virtualenv
+
+To use virtual environments for python development check the
+[[Virtualenv]] page.
+
 h1. Others
 
 Need to do 2+2?: 
