@@ -1,3 +1,7 @@
+==============
+Rope Refactorings
+==============
+
 The rope library provides a lot of tools to perform refactorings. Let's see a typical session:
 
 Renaming
