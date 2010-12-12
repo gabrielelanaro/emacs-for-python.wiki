@@ -1,0 +1,1 @@
+You may want to run tests using 'compile-bookmarks', it will highlight also the filenames, pretty cool, absolutely.
