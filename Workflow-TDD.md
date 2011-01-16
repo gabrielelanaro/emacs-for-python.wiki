@@ -7,8 +7,8 @@ The typical workflow for TDD is that:
 * Run the test
 * Watch it fail
 * Make it work
-* Eventually Refactor ( and make it work again)
-* Write another test
+* Eventually refactor (and make it work again)
+* Write another test (_da capo_)
 
 Often writing tests is not really easy (expecially when dealing with user-interfaces and functional tests) anyway, you can just take the hint to "think ahead".
 
@@ -24,7 +24,14 @@ setup.py
                  test_module1.py
 ```
 
-To write new tests I use yasnippet snippets in particular `testcase`, `setup`, `defm`. You also will navigate all the time between files, I remaind you to the Navigating Tips reading.
+To write new tests I use yasnippet snippets in particular `testcase`,
+and `defm`. In addition I want to suggest you a new delicious library
+for writing tests in a modern, pythonic way:
+[Attest](http://packages.python.org/Attest/). IMHO, it is THE way to
+write tests.
+
+You will also navigate all the time between files, I remaind you to
+the [navigating tips][Tips] and [Rope][Rope] reading for ultra-fast navigation.
 
 ## Running
 I've not yet develped an integrated testing extension for emacs-for-python, anyway there's a very effective replacement. 
