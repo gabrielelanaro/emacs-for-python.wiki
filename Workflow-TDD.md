@@ -31,19 +31,23 @@ for writing tests in a modern, pythonic way:
 write tests.
 
 You will also navigate all the time between files, I remaind you to
-the [navigating tips][Tips] and [Rope][Rope] reading for ultra-fast navigation.
+the [[Tips]] and [[Rope Refactorings]] pages for tips about ultra-fast
+navigation (actually `imenu` and `goto definition`).
 
 ## Running
-I've not yet develped an integrated testing extension for emacs-for-python, anyway there's a very effective replacement. 
+I've not yet developed an integrated testing extension for emacs-for-python, anyway there's a very effective replacement.
 
-The builtin compile command, will run and parse output from a command, and hyperlink errors in files, delicious. The main problem with compile is that whether it does remember the command, doesn't remember the directory where the command was called. To solve this problem comes in **compile-bookmarks** (install it from ELPA for now, then I'll bundle it). With compile bookmarks a "Compile" voice will appear in your menubar (C-<F10> toggle menubar), here you can add your compile bookmarks, it will also remember the directories.
+The builtin compile command, will run and parse output from a command, and hyperlink errors in files. The main problem with compile is that whether it does remember the command, doesn't remember the directory where the command was called. To solve this problem comes in **compile-bookmarks** (install it from [ELPA](http://tromey.com/elpa/) for now, then I'll bundle it). With compile bookmarks a "Compile" voice will appear in your menubar (C-<F10> toggle-menubar), here you can add your compile bookmarks, it will also remember the directories.
 
-In conclusion my tips are:
+Use M-x compile with a command to run tests from the correct directory, then click on Compile->Add and it will prompt you for command to add (the last one you typed).
 
-use M-x compile with a command to run tests (I use nosetests all the time) from the correct directory, then click on Compile->Add and it will prompt you for command to add (the last one you typed).
-
-You can also use the virtualenv extension to activate a new virtualenv and run commands in it.
+You can also use the [[Virtualenv]] extension bundled and developed in
+emacs-for-python to use virtual environments when you're doing your testing.
 
 ## Refactor
 
-To refactor I can remaind you to the rope refactoring tips.
+For refactoring tips you may want to use the emacs built in editing
+features, they are powerful and fast enough to accomplish most of the tasks.
+There's also the dedicate rope refactoring library, I suggest to use
+it for most complex tasks like renaming functions in all the modules
+or extracting methods. You can read more about this subject in the [[Rope Refactorings]] page.
