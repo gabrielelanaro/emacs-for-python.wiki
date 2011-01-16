@@ -1,6 +1,54 @@
-======
+========
 Snippets
-======
+========
 
-*doc* snippet
-^^^^^^^^^^^^^
+In this section are described the most useful emacs-for-python snippets (using the
+Yasnippet_ extension). It is possible that for the same keyword there
+are two available snippets, you will prompted by yasnippet when using it.
+
+If you write some awesome and useful snippet, tell me and I will
+include in emacs-for-python!
+
+doc
+  This is used to document the code you're using, it insert the double
+  triple quotes::
+
+    """_
+    """
+
+class
+  Insert the *class* snippet, reduced to bare-bones::
+
+    class ClassName(Base):
+    _
+
+init
+  Insert the constructor method of the class::
+
+    def __init__(self, ...):
+    _
+
+def
+  New function definition
+
+defm
+  New method definition, like *def* but with the self parameter
+
+testcase
+  New `unittest.TestCase` class used for unittests
+
+ifmain
+  Used at the end of file in executable scripts, I use it all the time::
+
+  if __name__ == '__main__':
+    _
+
+prop
+  Helper to define a new class property
+
+for, while, from
+  The classics, they are by default included in yasnippet but I don't
+  use them so much.
+
+
+.. _Yasnippet: http://code.google.com/p/yasnippet/
