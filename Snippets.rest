@@ -6,7 +6,7 @@ In this section are described the most useful emacs-for-python snippets (using t
 Yasnippet_ extension). It is possible that for the same keyword there
 are two available snippets, you will prompted by yasnippet when using it.
 
-If you write some awesome and useful snippet, `tell me<https://github.com/gabrielelanaro/emacs-for-python/issues>`_ and I will
+If you write some awesome and useful snippet, `tell me <https://github.com/gabrielelanaro/emacs-for-python/issues>`_ and I will
 include in emacs-for-python!
 
 doc
