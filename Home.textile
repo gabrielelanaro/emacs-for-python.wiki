@@ -6,4 +6,12 @@ This package is a collection of emacs extensions to boost the productivity using
 in your .emacs file.
 Hopefully I will provide a better packaging way (fixing names, cleaning, archiving...)
 
-I've at least drafted a page with the typical [[Workflow]], that presents in an useful manner which are the most useful features.
+Here are summarized the pages of this wiki:
+
+- [[Workflow]]: The first introduction about main features and
+common usage of emacs-for-python
+- [[Virtualenv]]: Description of the virtualenv.el extension
+- [[Snippets]]: List of the (ya)snippets included in emacs-for-python
+- [[Workflow-TDD]]: Explanation and workflow focusing on Test Driven Development technique.
+- [[Rope Refactorings]]: Practical description and usages of the ropemacs refactorings
+- [[Tips]]: General tips and tricks not covered in main topics.
