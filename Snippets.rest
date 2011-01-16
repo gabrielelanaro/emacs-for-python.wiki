@@ -37,13 +37,13 @@ defm
   New method definition, like *def* but with the self parameter
 
 testcase
-  New `unittest.TestCase` class used for unittests
+  New ``unittest.TestCase`` class used for unittests
 
 ifmain
   Used at the end of file in executable scripts, I use it all the time::
 
     if __name__ == '__main__':
-      _
+        _
 
 prop
   Helper to define a new class property
