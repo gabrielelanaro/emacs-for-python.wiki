@@ -42,8 +42,8 @@ testcase
 ifmain
   Used at the end of file in executable scripts, I use it all the time::
 
-  if __name__ == '__main__':
-    _
+    if __name__ == '__main__':
+      _
 
 prop
   Helper to define a new class property
