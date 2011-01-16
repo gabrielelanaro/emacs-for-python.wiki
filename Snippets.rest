@@ -10,11 +10,13 @@ If you write some awesome and useful snippet, `tell me<https://github.com/gabrie
 include in emacs-for-python!
 
 doc
-  This is used to document the code you're using, it insert the double
+  This is used to document the code you're using, it insert the 
   triple quotes::
 
     """_
     """
+
+  note that if you're using cua-mode you can select a region, then type *doc* and the region will be wrapped with triple quotes!
 
 class
   Insert the *class* snippet, reduced to bare-bones::
