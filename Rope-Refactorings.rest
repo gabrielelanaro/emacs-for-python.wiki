@@ -6,9 +6,15 @@ The rope library provides a lot of tools to perform refactorings. Let's see a ty
 
 Renaming
 ........
-Renaming in ropemacs is quite intelligent all you have to do is to use it
+Renaming in ropemacs is quite intelligent all you have to do is to use it. All the renaming performed are project-wise and you con perform a rename on a lot of things:
 
-Change signature is great
+- variables
+- attributes
+- keyword parameters
+- modules
+
+more info about actual examples:
+https://bitbucket.org/agr/rope/src/c4df5fe957fd/docs/overview.txt
 
 Moving
 ......
