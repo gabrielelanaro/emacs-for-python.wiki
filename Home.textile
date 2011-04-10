@@ -16,4 +16,5 @@ Here are summarized the pages of this wiki:
 - [[Tips]]: General tips and tricks not covered in main topics.
 
 <h2>External Links</h2>
-- Jozef Ševčík blog post about emacs-for-python http://maddemcode.com/python/emacs-and-python-the-definitive-answer/
+
+- Jozef Ševčík blog post about emacs-for-python [http://maddemcode.com/python/emacs-and-python-the-definitive-answer/]
