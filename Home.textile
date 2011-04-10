@@ -14,3 +14,6 @@ Here are summarized the pages of this wiki:
 - [[Workflow-TDD]]: Explanation and workflow focusing on Test Driven Development technique.
 - [[Rope Refactorings]]: Practical description and usages of the ropemacs refactorings
 - [[Tips]]: General tips and tricks not covered in main topics.
+
+<h2>External Links</h2>
+- Jozef Ševčík blog post about emacs-for-python http://maddemcode.com/python/emacs-and-python-the-definitive-answer/
