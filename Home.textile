@@ -14,6 +14,7 @@ Here are summarized the pages of this wiki:
 - [[Workflow-TDD]]: Explanation and workflow focusing on Test Driven Development technique.
 - [[Rope Refactorings]]: Practical description and usages of the ropemacs refactorings
 - [[Tips]]: General tips and tricks not covered in main topics.
+- [[Troubleshooting]] : common problems and solutions
 
 <h2>External Links</h2>
 
