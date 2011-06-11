@@ -8,13 +8,14 @@ Hopefully I will provide a better packaging way (fixing names, cleaning, archivi
 
 Here are summarized the pages of this wiki:
 
-- [[Workflow]]: The first introduction about main features and common usage of emacs-for-python
-- [[Virtualenv]]: Description of the virtualenv.el extension
-- [[Snippets]]: List of the (ya)snippets included in emacs-for-python
-- [[Workflow-TDD]]: Explanation and workflow focusing on Test Driven Development technique.
-- [[Rope Refactorings]]: Practical description and usages of the ropemacs refactorings
-- [[Tips]]: General tips and tricks not covered in main topics.
-- [[Troubleshooting]] : common problems and solutions
+- [[Workflow]]: The first introduction about main features and common usage of emacs-for-python;
+- [[Virtualenv]]: Description of the virtualenv.el extension;
+- [[Snippets]]: List of the (ya)snippets included in emacs-for-python;
+- [[Editing Facilities]]: Speed up code editing with these neat tricks;
+- [[Workflow-TDD]]: Explanation and workflow focusing on Test Driven Development technique;
+- [[Rope Refactorings]]: Practical description and usages of the ropemacs refactorings;
+- [[Tips]]: General tips and tricks not covered in main topics;
+- [[Troubleshooting]] : common problems and solutions.
 
 <h2>External Links</h2>
 
