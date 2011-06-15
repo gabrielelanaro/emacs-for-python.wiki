@@ -2,7 +2,27 @@
 Rope Refactorings
 =================
 
-The rope library provides a lot of tools to perform refactorings. Let's see a typical session:
+The rope library provides a lot of tools to perform refactorings. 
+
+Emacs-for-python will automatically open Rope projects in the current (.) and upper (..) directory. 
+
+If you havent created a rope project for your Python sources yet do it with C-x p o. 
+
+Thats also the shortcut for opening a project.
+
+
+Useful Shortcuts
+........
+
+- strg+x p o - open rope project
+- strg+x p f - find file in rope project
+- strg+c d - python doc for module / method
+- strg+c g - goto definition
+- strg+c f - find occurencies
+- strg +c r r - refactoring rename
+
+for more shortcuts have a look at https://bitbucket.org/agr/rope/src/c4df5fe957fd/docs/overview.txt
+
 
 Renaming
 ........
