@@ -31,7 +31,7 @@ There are also editing facilities:
 * _snippets_ with yasnippet (with modified, more python-compliant snippets). Type the start of a word, like "class", press TAB and it expands itself in a snippet. It's integrated with auto-completion, they don't collide. You can find the snippets in the emacs-for-python directory under extensions/yasnippet/snippets. If you want to write your own snippets have a look at [[http://yasnippet.googlecode.com/svn/trunk/doc/snippet-development.html]]
 * _auto-closing brackets_, type a bracket, it will be closed automatically. Select a region of text, type an opening bracket, the text is wrapped between brackets automatically. You can't live without that.
 * _open-next-line_: type @C-o@ inside a sentence, you will be teleported to the next line, with the correct indentation.
-* Moving lines or regions with M-<up>, M-<down>, M-<left>, M-<right>
+* Moving lines or regions with M-Up, M-Down, M-Left, M-Right
 
 After editing the files you may want to execute the code.  I would not
 recommend the execution facilities of "python-mode", instead I suggest
