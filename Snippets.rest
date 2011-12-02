@@ -30,6 +30,19 @@ init
     def __init__(self, ...):
     _
 
+super
+  Automatically call the super method in this way::
+
+      class MyFrame(wx.Frame)
+          def __init__(self, name = "MyName"):
+               <TAB>
+
+  produces::
+
+      class MyFrame(wx.Frame)
+          def __init__(self, name = "MyName"):
+              super(MyFrame, self).__init__(name="MyName)_
+
 def
   New function definition
 
