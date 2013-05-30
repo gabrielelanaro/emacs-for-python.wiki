@@ -14,12 +14,12 @@ Thats also the shortcut for opening a project.
 Useful Shortcuts
 ........
 
-- strg+x p o - open rope project
-- strg+x p f - find file in rope project
-- strg+c d - python doc for module / method
-- strg+c g - goto definition
-- strg+c f - find occurencies
-- strg +c r r - refactoring rename
+- C-x p o - open rope project
+- C-x p f - find file in rope project
+- C-c d - python doc for module / method
+- C-c g - goto definition
+- C-c f - find occurencies
+- C-c r r - refactoring rename
 
 for more shortcuts have a look at https://bitbucket.org/agr/rope/src/c4df5fe957fd/docs/overview.txt
 
