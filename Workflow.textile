@@ -1,23 +1,16 @@
 h1. Intro
 
-Emacs-for-python package is configured to be upstarted quickly, you
-shouldn't spend your time in configuring and tweaking your Emacs
-environment (and searching for appropriate extensions).
+Emacs-for-python package is configured to be upstarted quickly, you shouldn't spend your time in configuring and tweaking your Emacs environment (and searching for appropriate extensions).
 
-Most of the selected extensions are "intelligent", they aren't
-intrusive and they don't touch your focus.
+Most of the selected extensions are "intelligent", they aren't intrusive and they don't touch your focus.
 
 After installing the package (it's a matter of load-file), fire up Emacs.
 
 h1. Starting
 
-To open a new file you can proceed as usual, with the @C-x
-C-f@ keystrokes, you would see the _ido-mode_ prompt with fuzzy
-completion enabled. 
+To open a new file you can proceed as usual, with the @C-x C-f@ keystrokes, you would see the _ido-mode_ prompt with fuzzy completion enabled. 
 
-It's fairly intuitive, type some keywords and you
-will be searching through files. It remembers your choices and prompt
-you for the most used files.
+It's fairly intuitive, type some keywords and you will be searching through files. It remembers your choices and prompt you for the most used files.
 
 h1. Editing
 
@@ -33,17 +26,14 @@ There are also editing facilities:
 * _open-next-line_: type @C-o@ inside a sentence, you will be teleported to the next line, with the correct indentation.
 * Moving lines or regions with M-Up, M-Down, M-Left, M-Right
 
-After editing the files you may want to execute the code.  I would not
-recommend the execution facilities of "python-mode", instead I suggest
-you to act in this way:
+After editing the files you may want to execute the code.  I would not recommend the execution facilities of "python-mode", instead I suggest you to act in this way:
 
 <pre>
 M-x compile
 <interactive> python whatever_test_to_do
 </pre>
 
-In this way the trace-backs are automatically highlighted and you can
-re-run easily the command (Be careful to the working directory!)
+In this way the trace-backs are automatically highlighted and you can re-run easily the command (Be careful to the working directory!)
 
 Very Good! Test are all green, you may want to register your changes to version control:
 
@@ -53,8 +43,7 @@ This will select the right thing to do, if the file is unregistered, it will be 
 
 h3. Virtualenv
 
-To use virtual environments for python development check the
-[[Virtualenv]] page.
+To use virtual environments for python development check the [[Virtualenv]] page.
 
 h1. Others
 
@@ -62,11 +51,9 @@ Need to do 2+2?:
 
 @M-c q@
 
-Will prompt you for an expression, the result is in the kill ring, you
-can yank it in the text with @C-y@
+Will prompt you for an expression, the result is in the kill ring, you can yank it in the text with @C-y@
 
-Cut/Copy/Paste from external applications is easy, the keys are
-remapped with the @super@ key:
+Cut/Copy/Paste from external applications is easy, the keys are remapped with the @super@ key:
 
 <pre>
 Cut:   s-x
