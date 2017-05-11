@@ -26,7 +26,7 @@ for more shortcuts have a look at https://bitbucket.org/agr/rope/src/c4df5fe957f
 
 Renaming
 ........
-Renaming in ropemacs is quite intelligent all you have to do is to use it. All the renaming performed are project-wise and you con perform a rename on a lot of things:
+Renaming in ropemacs is quite intelligent all you have to do is to use it. All the renaming performed are project-wise and you can perform a rename on a lot of things:
 
 - variables
 - attributes
